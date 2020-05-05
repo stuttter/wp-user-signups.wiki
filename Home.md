@@ -1,6 +1,10 @@
-Welcome to the WP User Signups wiki!
+WP User Signups is the best way to manage user & site sign-ups in WordPress.
 
-Checkout the [WordPress.org Plugin Page](https://wordpress.org/plugins/wp-user-signups) for some more details!
+Use it to:
+
+* View & manage user sign-ups the WordPress way
+* Resend activation emails to users who haven't received theirs yet
+* Manually edit & activate sign-ups for users who are having trouble
 
 # Screenshots
 
